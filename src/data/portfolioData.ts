@@ -31,7 +31,7 @@ export const HERO = {
 
 /* ───────────── 3. LOADING SCREEN ───────────── */
 export const LOADER = {
-  statement: 'DATA. INSIGHTS. INTELLIGENT SOLUTIONS.',
+  statement: 'FROM DATA TO INSIGHTS. FROM INSIGHTS TO IMPACT.',
   redWords: ['DATA', 'INSIGHTS'],
 };
 
