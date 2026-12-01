@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kishoreka15.github.io/portfolio-part-2/sitemap.xml
